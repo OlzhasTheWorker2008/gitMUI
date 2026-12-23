@@ -1,0 +1,7 @@
+.main-content{
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+}
+.main-panel{
+    padding: 20px;
+}
